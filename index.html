@@ -17,19 +17,20 @@ a{color:inherit;text-decoration:none}
 .hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,black 0%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,black 0%,transparent 100%);pointer-events:none}
 .hero-vl{position:absolute;top:0;left:50%;width:0.5px;height:100%;background:linear-gradient(to bottom,transparent 0%,var(--line2) 20%,var(--line2) 80%,transparent 100%);pointer-events:none}
 .hero-in{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;width:100%}
-h1{font-family:var(--fs);font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:0.02em;margin-bottom:44px}
+h1{font-family:var(--fs);font-size:clamp(48px,7vw,84px);font-weight:300;letter-spacing:0.02em;margin-bottom:40px}
 h1 em{font-style:normal;color:var(--gold)}
-form{display:flex;width:100%;max-width:460px;border:0.5px solid var(--line2);background:rgba(17,31,46,0.7)}
+.cta{font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+form{display:flex;width:100%;max-width:480px;border:0.5px solid var(--line2);background:rgba(17,31,46,0.7)}
 input[type="email"]{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--white);font-family:var(--fn);font-size:14px;font-weight:300;padding:15px 18px}
 input[type="email"]::placeholder{color:var(--slate)}
-button{font-family:var(--fn);font-size:11px;font-weight:500;letter-spacing:0.17em;text-transform:uppercase;color:var(--navy);background:var(--gold);border:0;padding:15px 30px;cursor:pointer}
+button{font-family:var(--fn);font-size:11px;font-weight:500;letter-spacing:0.17em;text-transform:uppercase;color:var(--navy);background:var(--gold);border:0;padding:15px 26px;cursor:pointer;white-space:nowrap}
 button:hover{opacity:0.8}
 .hp{position:absolute;left:-9999px}
 .status{min-height:22px;margin-top:16px;font-size:12px;color:var(--slate-l)}
 .note{margin-top:10px;font-size:10px;letter-spacing:0.09em;color:var(--slate)}
 footer{border-top:0.5px solid var(--line);padding:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--slate)}
 footer a{color:var(--slate-l)}
-@media(max-width:440px){form{flex-direction:column}}
+@media(max-width:480px){form{flex-direction:column}}
 </style>
 </head>
 <body>
@@ -38,10 +39,11 @@ footer a{color:var(--slate-l)}
   <div class="hero-vl"></div>
   <div class="hero-in">
     <h1>Arcstone<em>.</em></h1>
+    <p class="cta">Request more information</p>
     <form id="enquiry" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
       <input type="email" name="email" placeholder="Email address" required>
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
-      <button type="submit">Submit</button>
+      <button type="submit">Request information</button>
     </form>
     <div class="status" id="status"></div>
     <p class="note">Your email is used only to reply to you and is never shared.</p>
